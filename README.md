@@ -148,7 +148,15 @@
 
 ## 📦 Installation
 
-Install the theme with your preferred package manager, such as [lazy.nvim](https://github.com/folke/lazy.nvim):
+Install the theme with your preferred package manager, such as:
+
+### [vim.pack](https://neovim.io/doc/user/pack/#vim.pack)
+
+```lua
+vim.pack.add({"https://github.com/AzureZee/dracula.nvim"})
+```
+
+### [lazy.nvim](https://github.com/folke/lazy.nvim)
 
 ```lua
 {
