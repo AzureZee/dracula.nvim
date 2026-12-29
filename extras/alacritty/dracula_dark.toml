@@ -1,0 +1,32 @@
+# -----------------------------------------------------------------------------
+# Dracula Alacritty Colors
+# Theme: Dracula Dark
+# Upstream: https://github.com/Mofiqul/dracula.nvim/raw/main/extras/alacritty/dracula_dark.toml
+# -----------------------------------------------------------------------------
+
+# Default colors
+[colors.primary]
+background = '#282a36'
+foreground = '#f8f8f2'
+
+# Normal colors
+[colors.normal]
+black = '#20222b'
+red = '#ff5555'
+green = '#50fa7b'
+yellow = '#f1fa8c'
+blue = '#bd93f9'
+magenta = '#ff79c6'
+cyan = '#8be9fd'
+white = '#abb2bf'
+
+# Bright colors
+[colors.bright]
+black = '#44475a'
+red = '#ff7171'
+green = '#a1ffb2'
+yellow = '#ffffff'
+blue = '#c8a3ff'
+magenta = '#ff92ce'
+cyan = '#bef2ff'
+white = '#f8f8f2'

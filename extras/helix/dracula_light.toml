@@ -1,0 +1,169 @@
+attribute = { fg = "#036a96" }
+comment = { fg = "#6c664b", modifiers = ["italic"] }
+"comment.block.documentation" = { fg = "#846e15", modifiers = ["italic"] }
+constant = { fg = "#a34d14" }
+"constant.builtin" = { fg = "#a34d14" }
+"constant.builtin.boolean" = { fg = "#a34d14" }
+"constant.character" = { fg = "#846e15" }
+"constant.character.escape" = { fg = "#846e15" }
+"constant.numeric" = { fg = "#a34d14" }
+"constant.numeric.float" = { fg = "#a34d14" }
+"constant.numeric.integer" = { fg = "#a34d14" }
+constructor = { fg = "#036a96" }
+"diagnostic.error" = { underline = { style = "curl" } }
+"diagnostic.hint" = { underline = { style = "curl" } }
+"diagnostic.info" = { underline = { style = "curl" } }
+"diagnostic.warning" = { underline = { style = "curl" } }
+"diff.delta" = { bg = "#f0ebda", fg = "#846e15" }
+"diff.delta.moved" = { fg = "#644ac9" }
+"diff.minus" = { bg = "#f2cbbb", fg = "#cb3a2a" }
+"diff.plus" = { bg = "#c4d9b3", fg = "#14710a" }
+error = { fg = "#cb3a2a" }
+function = { fg = "#14710a" }
+"function.builtin" = { fg = "#036a96" }
+"function.macro" = { fg = "#14710a" }
+"function.method" = { fg = "#14710a" }
+"function.special" = { fg = "#a3144d" }
+hint = { fg = "#036a96" }
+info = { fg = "#036a96" }
+keyword = { fg = "#a3144d" }
+"keyword.control" = { fg = "#a3144d" }
+"keyword.control.conditional" = { fg = "#a3144d" }
+"keyword.control.exception" = { fg = "#a3144d" }
+"keyword.control.repeat" = { fg = "#a3144d" }
+"keyword.control.return" = { fg = "#a3144d" }
+"keyword.directive" = { fg = "#a3144d" }
+"keyword.function" = { fg = "#a3144d" }
+"keyword.operator" = { fg = "#a3144d" }
+label = { fg = "#036a96" }
+"markup.bold" = { fg = "#1f1f1f", modifiers = ["bold"] }
+"markup.heading" = { fg = "#644ac9", modifiers = ["bold"] }
+"markup.heading.completion" = { bg = "#f5f1e3", fg = "#1f1f1f" }
+"markup.heading.hover" = { bg = "#afa78f" }
+"markup.italic" = { fg = "#1f1f1f", modifiers = ["italic"] }
+"markup.link" = { fg = "#a34d14", modifiers = ["bold"] }
+"markup.link.label" = { fg = "#036a96" }
+"markup.link.text" = { fg = "#a34d14", modifiers = ["bold"] }
+"markup.link.url" = { fg = "#846e15", underline = { style = "line" } }
+"markup.list" = { fg = "#036a96" }
+"markup.normal.completion" = { fg = "#6c664b" }
+"markup.normal.hover" = { fg = "#4a4a4a" }
+"markup.raw" = { fg = "#846e15" }
+"markup.raw.inline" = { fg = "#846e15" }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+namespace = { fg = "#a34d14" }
+operator = { fg = "#a3144d" }
+special = { fg = "#036a96" }
+string = { fg = "#846e15" }
+"string.regexp" = { fg = "#036a96" }
+"string.special" = { fg = "#036a96" }
+tag = { fg = "#036a96" }
+type = { fg = "#036a96" }
+"type.builtin" = { fg = "#036a96" }
+"type.enum" = { fg = "#036a96" }
+"type.enum.variant" = { fg = "#a34d14" }
+"ui.background" = { bg = "bg" }
+"ui.bufferline.active" = { bg = "bg_visual", fg = "fg" }
+"ui.cursor" = { bg = "#1f1f1f", fg = "#fffbeb" }
+"ui.cursor.match" = { fg = "#1f1f1f", underline = { style = "line" } }
+"ui.linenr" = { fg = "#6c664b" }
+"ui.linenr.select" = { fg = "#1f1f1f", modifiers = ["bold"] }
+"ui.menu" = { bg = "#f5f1e3", fg = "#1f1f1f" }
+"ui.menu.scroll" = { bg = 15394777, fg = 10195576 }
+"ui.menu.selected" = { bg = "#afa78f" }
+"ui.popup" = { bg = "#f5f1e3", fg = "#3587a7" }
+"ui.selection" = { bg = "bg_highlight" }
+"ui.statusline" = { bg = "#f5f1e3", fg = "#4a4a4a" }
+"ui.statusline.inactive" = { bg = "#f5f1e3", fg = "#9b9278" }
+"ui.statusline.normal" = { bg = "blue", fg = "black" }
+"ui.text" = { bg = "#fffbeb", fg = "#1f1f1f" }
+"ui.text.focus" = { bg = "#cfcfde" }
+"ui.text.inactive" = { fg = "#6c664b", modifiers = ["italic"] }
+"ui.text.info" = { bg = "#f5f1e3", fg = "#1f1f1f" }
+"ui.virtual.inlay-hint" = { bg = "#e6ede3", fg = "#036a96" }
+"ui.window" = { fg = "#ccc9bc", modifiers = ["bold"] }
+variable = { fg = "#1f1f1f" }
+"variable.builtin" = { fg = "#644ac9", modifiers = ["italic"] }
+"variable.other.member" = { fg = "#1f1f1f" }
+"variable.parameter" = { fg = "#1f1f1f" }
+warning = { fg = "#846e15" }
+
+[palette]
+bg = "#fffbeb"
+bg_dark = "#f5f1e3"
+bg_dark1 = "#e8e4d8"
+bg_float = "#f5f1e3"
+bg_highlight = "#e2deca"
+bg_popup = "#f5f1e3"
+bg_search = "#cfcfde"
+bg_sidebar = "#f5f1e3"
+bg_statusline = "#f5f1e3"
+bg_visual = "#cfcfde"
+black = "#ccc9bc"
+blue = "#644ac9"
+blue0 = "#cfcfde"
+blue1 = "#036a96"
+blue2 = "#036a96"
+blue5 = "#036a96"
+blue6 = "#036a96"
+blue7 = "#9b9278"
+border = "#ccc9bc"
+border_highlight = "#3587a7"
+comment = "#6c664b"
+cyan = "#036a96"
+dark3 = "#d4ceb8"
+dark5 = "#9b9278"
+"diff.add" = "#c4d9b3"
+"diff.change" = "#f0ebda"
+"diff.delete" = "#f2cbbb"
+"diff.text" = "#9b9278"
+error = "#cb3a2a"
+fg = "#1f1f1f"
+fg_dark = "#4a4a4a"
+fg_float = "#1f1f1f"
+fg_gutter = "#9b9278"
+fg_sidebar = "#4a4a4a"
+"git.add" = "#14710a"
+"git.change" = "#846e15"
+"git.delete" = "#cb3a2a"
+"git.ignore" = "#d4ceb8"
+green = "#14710a"
+green1 = "#14710a"
+green2 = "#14710a"
+hint = "#036a96"
+info = "#036a96"
+magenta = "#a3144d"
+magenta2 = "#c43f6e"
+orange = "#a34d14"
+purple = "#644ac9"
+rainbow = "#644ac9"
+"rainbow.2" = "#846e15"
+"rainbow.3" = "#14710a"
+"rainbow.4" = "#036a96"
+"rainbow.5" = "#a3144d"
+"rainbow.6" = "#644ac9"
+"rainbow.7" = "#a34d14"
+"rainbow.8" = "#cb3a2a"
+red = "#cb3a2a"
+red1 = "#cb3a2a"
+teal = "#036a96"
+"terminal.black" = "#ccc9bc"
+"terminal.black_bright" = "#d4ceb8"
+"terminal.blue" = "#644ac9"
+"terminal.blue_bright" = "#714eef"
+"terminal.cyan" = "#036a96"
+"terminal.cyan_bright" = "#0077a8"
+"terminal.green" = "#14710a"
+"terminal.green_bright" = "#107f00"
+"terminal.magenta" = "#a3144d"
+"terminal.magenta_bright" = "#be0057"
+"terminal.red" = "#cb3a2a"
+"terminal.red_bright" = "#ed2f00"
+"terminal.white" = "#4a4a4a"
+"terminal.white_bright" = "#1f1f1f"
+"terminal.yellow" = "#846e15"
+"terminal.yellow_bright" = "#947a00"
+terminal_black = "#d4ceb8"
+todo = "#644ac9"
+warning = "#846e15"
+yellow = "#846e15"

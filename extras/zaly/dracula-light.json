@@ -1,0 +1,163 @@
+{
+  "$schema": "https://zaly.dev/schemas/theme.schema.json",
+  "accent": "#a34d14",
+  "bg": "#fffbeb",
+  "border": "#3587a7",
+  "borderTitle": {
+    "bold": true,
+    "fg": "#3587a7"
+  },
+  "code": {
+    "bg": "#f5f1e3-1"
+  },
+  "comment": {
+    "fg": "#6c664b",
+    "italic": true
+  },
+  "delim": {
+    "fg": "#036a96"
+  },
+  "diffAdd": {
+    "bg": "#c4d9b3"
+  },
+  "diffContext": {
+    "bg": "#f0ebda"
+  },
+  "diffDel": {
+    "bg": "#f2cbbb"
+  },
+  "divider": "#3587a7",
+  "error": "#cb3a2a",
+  "fg": "#1f1f1f",
+  "gutter": "#9b9278",
+  "highlight": {
+    "bg": "#e2deca",
+    "fg": "#1f1f1f"
+  },
+  "id": "dracula-light",
+  "info": "#036a96",
+  "mdCode": {
+    "bg": "#d4ceb8",
+    "fg": "#644ac9"
+  },
+  "mdCodeBlock": {
+    "bg": "#f5f1e3-1",
+    "fg": "#1f1f1f"
+  },
+  "mdHeading": {
+    "bg": "#f0e9e8",
+    "bold": true,
+    "fg": "#644ac9"
+  },
+  "mdHeading1": {
+    "bg": "#f0e9e8",
+    "bold": true,
+    "fg": "#644ac9"
+  },
+  "mdHeading2": {
+    "bg": "#f3edd6",
+    "bold": true,
+    "fg": "#846e15"
+  },
+  "mdHeading3": {
+    "bg": "#e8edd5",
+    "bold": true,
+    "fg": "#14710a"
+  },
+  "mdHeading4": {
+    "bg": "#e6ede3",
+    "bold": true,
+    "fg": "#036a96"
+  },
+  "mdHeading5": {
+    "bg": "#f6e4db",
+    "bold": true,
+    "fg": "#a3144d"
+  },
+  "mdHeading6": {
+    "bg": "#f0e9e8",
+    "bold": true,
+    "fg": "#644ac9"
+  },
+  "mdHr": {
+    "bold": true,
+    "fg": "#a34d14"
+  },
+  "mdLink": {
+    "fg": "#036a96",
+    "underline": true
+  },
+  "mdListBullet": {
+    "fg": "#a34d14"
+  },
+  "mdListChecked": {
+    "fg": "#14710a"
+  },
+  "mdListUnchecked": {
+    "fg": "#644ac9"
+  },
+  "mdQuote": {
+    "fg": "#6c664b",
+    "italic": false
+  },
+  "mdTable": "#a34d14",
+  "mdTag": {
+    "fg": "#cb3a2a"
+  },
+  "mdTagDelimiter": {
+    "fg": "#036a96"
+  },
+  "muted": "#d4ceb8",
+  "name": "Dracula Light",
+  "overlay": {
+    "bg": "#f5f1e3",
+    "fg": "#1f1f1f"
+  },
+  "primary": "#644ac9",
+  "quiet": {
+    "dim": true,
+    "fg": "#d4ceb8",
+    "italic": true
+  },
+  "selection": {
+    "bg": "#cfcfde"
+  },
+  "shiki": "dracula-soft",
+  "success": "#036a96",
+  "syntaxBoolean": {
+    "fg": "#036a96"
+  },
+  "syntaxBracket": {
+    "fg": "#4a4a4a"
+  },
+  "syntaxConstant": {
+    "fg": "#644ac9"
+  },
+  "syntaxDelimiter": {
+    "fg": "#036a96"
+  },
+  "syntaxField": {
+    "fg": "#644ac9"
+  },
+  "syntaxFunction": {
+    "fg": "#644ac9"
+  },
+  "syntaxNumber": {
+    "fg": "#a34d14"
+  },
+  "syntaxSpecial": {
+    "fg": "#036a96"
+  },
+  "syntaxString": {
+    "fg": "#14710a"
+  },
+  "title": {
+    "bold": true,
+    "fg": "#644ac9"
+  },
+  "ui": {
+    "bg": "#f5f1e3",
+    "fg": "#1f1f1f"
+  },
+  "warn": "#846e15"
+}

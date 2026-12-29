@@ -1,0 +1,38 @@
+# Dracula color theme for Zathura
+# Swaps Foreground for Background to get a light version if the user prefers
+#
+# Dracula color theme
+#
+set notification-error-bg "#cb3a2a"
+set notification-error-fg "#1f1f1f"
+set notification-warning-bg "#846e15"
+set notification-warning-fg "#d4ceb8"
+set notification-bg "#fffbeb"
+set notification-fg "#1f1f1f"
+set completion-bg "#fffbeb"
+set completion-fg "#4a4a4a"
+set completion-group-bg "#fffbeb"
+set completion-group-fg "#4a4a4a"
+set completion-highlight-bg "#d4ceb8"
+set completion-highlight-fg "#1f1f1f"
+set index-bg "#fffbeb"
+set index-fg "#1f1f1f"
+set index-active-bg "#d4ceb8"
+set index-active-fg "#1f1f1f"
+set inputbar-bg "#fffbeb"
+set inputbar-fg "#1f1f1f"
+set statusbar-bg "#fffbeb"
+set statusbar-fg "#1f1f1f"
+set highlight-color "#846e15"
+set highlight-active-color "#14710a"
+set default-bg "#fffbeb"
+set default-fg "#1f1f1f"
+set render-loading true
+set render-loading-fg "#fffbeb"
+set render-loading-bg "#1f1f1f"
+#
+# Recolor mode settings
+# <C-r> to switch modes
+#
+set recolor-lightcolor "#fffbeb"
+set recolor-darkcolor "#1f1f1f"

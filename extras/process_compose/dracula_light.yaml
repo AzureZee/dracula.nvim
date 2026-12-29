@@ -1,0 +1,36 @@
+style:
+  name: dracula_light
+  body:
+    fgColor: '#1f1f1f'
+    bgColor: '#f5f1e3'
+    secondaryTextColor: '#4a4a4a'
+    tertiaryTextColor: '${fg_visual}'
+    borderColor: '#9b9278'
+  stat_table:
+    keyFgColor: '#846e15'
+    valueFgColor: '#1f1f1f'
+    logoColor: '#846e15'
+  proc_table:
+    fgColor: '#644ac9'
+    fgWarning: '#846e15'
+    fgPending: '#d4ceb8'
+    fgCompleted: '#14710a'
+    fgError: '#cb3a2a'
+    headerFgColor: '#1f1f1f'
+  help:
+    fgColor: '#036a96'
+    keyColor: '#1f1f1f'
+    hlColor: '#14710a'
+    categoryFgColor: '#036a96'
+  dialog:
+    fgColor: '#036a96'
+    bgColor: '#ccc9bc'
+    contrastBgColor: '#fffbeb'
+    attentionBgColor: '#cb3a2a'
+    buttonFgColor: '#ccc9bc'
+    buttonBgColor: '#e2deca'
+    buttonFocusFgColor: '#ccc9bc'
+    buttonFocusBgColor: '#644ac9'
+    labelFgColor: '#846e15'
+    fieldFgColor: '#ccc9bc'
+    fieldBgColor: '#9b9278'

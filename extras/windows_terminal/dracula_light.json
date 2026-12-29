@@ -1,0 +1,25 @@
+# Add the following object to your Windows Terminal configuration
+# https://learn.microsoft.com/en-us/windows/terminal/customize-settings/color-schemes#creating-your-own-color-scheme
+{
+    "background": "#fffbeb",
+    "black": "#ccc9bc",
+    "blue": "#644ac9",
+    "brightBlack": "#d4ceb8",
+    "brightBlue": "#644ac9",
+    "brightCyan": "#036a96",
+    "brightGreen": "#14710a",
+    "brightPurple": "#644ac9",
+    "brightRed": "#cb3a2a",
+    "brightWhite": "#1f1f1f",
+    "brightYellow": "#846e15",
+    "cursorColor": "#1f1f1f",
+    "cyan": "#036a96",
+    "foreground": "#1f1f1f",
+    "green": "#14710a",
+    "name": "Dracula Light",
+    "purple": "#a3144d",
+    "red": "#cb3a2a",
+    "selectionBackground": "#cfcfde",
+    "white": "#4a4a4a",
+    "yellow": "#846e15"
+}

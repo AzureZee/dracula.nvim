@@ -1,0 +1,40 @@
+{
+  "name": "Dracula Light",
+  "type": "custom",
+  "text": {
+    "primary": "#1f1f1f",
+    "secondary": "#4a4a4a",
+    "response": "#1f1f1f"
+  },
+  "background": {
+    "primary": "#fffbeb",
+    "diff": {
+      "added": "#c4d9b3",
+      "removed": "#f2cbbb"
+    }
+  },
+  "border": {
+    "default": "#e2deca",
+    "focused": "#644ac9"
+  },
+  "ui": {
+    "comment": "#6c664b",
+    "symbol": "#4a4a4a",
+    "gradient": ["#644ac9", "#a3144d", "#036a96"]
+  },
+  "Background": "#fffbeb",
+  "Foreground": "#1f1f1f",
+  "LightBlue": "#036a96",
+  "AccentBlue": "#a3144d",
+  "AccentPurple": "#644ac9",
+  "AccentCyan": "#036a96",
+  "AccentGreen": "#a34d14",
+  "AccentYellow": "#14710a",
+  "AccentRed": "#cb3a2a",
+  "DiffAdded": "#c4d9b3",
+  "DiffRemoved": "#f2cbbb",
+  "Comment": "#6c664b",
+  "Gray": "#4a4a4a",
+  "DarkGray": "#f5f1e3",
+  "GradientColors": ["#644ac9", "#a3144d", "#036a96"]
+}

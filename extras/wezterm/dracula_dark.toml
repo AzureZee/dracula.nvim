@@ -1,0 +1,45 @@
+[colors]
+foreground = "#f8f8f2"
+background = "#282a36"
+cursor_bg = "#f8f8f2"
+cursor_border = "#f8f8f2"
+cursor_fg = "#282a36"
+selection_bg = "#44475a"
+selection_fg = "#f8f8f2"
+split = "#bd93f9"
+compose_cursor = "#ffb86c"
+scrollbar_thumb = "#353747"
+
+ansi = ["#20222b", "#ff5555", "#50fa7b", "#f1fa8c", "#bd93f9", "#ff79c6", "#8be9fd", "#abb2bf"]
+brights = ["#44475a", "#ff7171", "#a1ffb2", "#ffffff", "#c8a3ff", "#ff92ce", "#bef2ff", "#f8f8f2"]
+
+[colors.tab_bar]
+inactive_tab_edge = "#21222c"
+background = "#282a36"
+
+[colors.tab_bar.active_tab]
+fg_color = "#21222c"
+bg_color = "#bd93f9"
+
+[colors.tab_bar.inactive_tab]
+fg_color = "#3b4048"
+bg_color = "#353747"
+
+[colors.tab_bar.inactive_tab_hover]
+fg_color = "#bd93f9"
+bg_color = "#353747"
+# intensity = "Bold"
+
+[colors.tab_bar.new_tab_hover]
+fg_color = "#bd93f9"
+bg_color = "#282a36"
+intensity = "Bold"
+
+[colors.tab_bar.new_tab]
+fg_color = "#bd93f9"
+bg_color = "#282a36"
+
+[metadata]
+aliases = []
+author = "folke"
+name = "dracula_dark"

@@ -1,0 +1,40 @@
+{
+  "name": "Dracula Dark",
+  "type": "custom",
+  "text": {
+    "primary": "#f8f8f2",
+    "secondary": "#abb2bf",
+    "response": "#f8f8f2"
+  },
+  "background": {
+    "primary": "#282a36",
+    "diff": {
+      "added": "#325e47",
+      "removed": "#5e353e"
+    }
+  },
+  "border": {
+    "default": "#353747",
+    "focused": "#bd93f9"
+  },
+  "ui": {
+    "comment": "#6272a4",
+    "symbol": "#abb2bf",
+    "gradient": ["#bd93f9", "#ff79c6", "#8be9fd"]
+  },
+  "Background": "#282a36",
+  "Foreground": "#f8f8f2",
+  "LightBlue": "#8be9fd",
+  "AccentBlue": "#ff79c6",
+  "AccentPurple": "#bd93f9",
+  "AccentCyan": "#8be9fd",
+  "AccentGreen": "#ffb86c",
+  "AccentYellow": "#50fa7b",
+  "AccentRed": "#ff5555",
+  "DiffAdded": "#325e47",
+  "DiffRemoved": "#5e353e",
+  "Comment": "#6272a4",
+  "Gray": "#abb2bf",
+  "DarkGray": "#21222c",
+  "GradientColors": ["#bd93f9", "#ff79c6", "#8be9fd"]
+}

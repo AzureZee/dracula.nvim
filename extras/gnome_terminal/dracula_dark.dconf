@@ -1,0 +1,18 @@
+# Import this theme as follows:
+# 1. Create a new profile for GNOME Terminal
+# 2. Copy the UUID of the new profile (bottom right corner of the preferences window)
+# 3. Replace <PROFILE_UUID> below with the copied UUID
+# 4. Execute `dconf load /org/gnome/terminal/legacy/profiles:/ < dracula_dark.dconf`
+
+[:<PROFILE_UUID>]
+background-color='rgb(40, 42, 54)'
+cursor-background-color='rgb(248, 248, 242)'
+cursor-colors-set=true
+cursor-foreground-color='rgb(40, 42, 54)'
+foreground-color='rgb(248, 248, 242)'
+highlight-background-color='rgb(248, 248, 242)'
+highlight-colors-set=true
+highlight-foreground-color='rgb(40, 42, 54)'
+palette=['rgb(68, 71, 90)', 'rgb(255, 85, 85)', 'rgb(80, 250, 123)', 'rgb(241, 250, 140)', 'rgb(189, 147, 249)', 'rgb(255, 121, 198)', 'rgb(139, 233, 253)', 'rgb(248, 248, 242)', 'rgb(68, 71, 90)', 'rgb(255, 85, 85)', 'rgb(80, 250, 123)', 'rgb(241, 250, 140)', 'rgb(189, 147, 249)', 'rgb(255, 121, 198)', 'rgb(139, 233, 253)', 'rgb(248, 248, 242)']
+use-theme-colors=false
+visible-name='Dracula Dark'

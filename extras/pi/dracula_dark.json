@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "Dracula Dark",
+  "colors": {
+    "accent": "#bd93f9",
+    "border": "#77c3d5",
+    "borderAccent": "#8be9fd",
+    "borderMuted": "#20222b",
+    "success": "#50fa7b",
+    "error": "#ff5555",
+    "warning": "#f1fa8c",
+    "muted": "#abb2bf",
+    "dim": "#6272a4",
+    "text": "",
+    "thinkingText": "#6272a4",
+
+    "selectedBg": "#44475a",
+    "userMessageBg": "#21222c",
+    "userMessageText": "",
+    "customMessageBg": "#21222c",
+    "customMessageText": "",
+    "customMessageLabel": "#bd93f9",
+    "toolPendingBg": "#353747",
+    "toolSuccessBg": "#353747",
+    "toolErrorBg": "#332c38",
+    "toolTitle": "",
+    "toolOutput": "#abb2bf",
+
+    "mdHeading": "#bd93f9",
+    "mdLink": "#8be9fd",
+    "mdLinkUrl": "#6272a4",
+    "mdCode": "#bd93f9",
+    "mdCodeBlock": "#21222c",
+    "mdCodeBlockBorder": "#6272a4",
+    "mdQuote": "#6272a4",
+    "mdQuoteBorder": "#6272a4",
+    "mdHr": "#ffb86c",
+    "mdListBullet": "#ffb86c",
+
+    "toolDiffAdded": "#325e47",
+    "toolDiffRemoved": "#5e353e",
+    "toolDiffContext": "#6272a4",
+
+    "syntaxComment": "#6272a4",
+    "syntaxKeyword": "#bd93f9",
+    "syntaxFunction": "#bd93f9",
+    "syntaxVariable": "#f8f8f2",
+    "syntaxString": "#50fa7b",
+    "syntaxNumber": "#ffb86c",
+    "syntaxType": "#8be9fd",
+    "syntaxOperator": "#8be9fd",
+    "syntaxPunctuation": "#8be9fd",
+
+    "thinkingOff": "#3b4048",
+    "thinkingMinimal": "#6272a4",
+    "thinkingLow": "#6272a4",
+    "thinkingMedium": "#bd93f9",
+    "thinkingHigh": "#ff79c6",
+    "thinkingXhigh": "#bd93f9",
+
+    "bashMode": "#ffb86c"
+  }
+}

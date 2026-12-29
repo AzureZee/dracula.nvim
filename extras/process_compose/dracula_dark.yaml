@@ -1,0 +1,36 @@
+style:
+  name: dracula_dark
+  body:
+    fgColor: '#f8f8f2'
+    bgColor: '#21222c'
+    secondaryTextColor: '#abb2bf'
+    tertiaryTextColor: '${fg_visual}'
+    borderColor: '#4b5263'
+  stat_table:
+    keyFgColor: '#f1fa8c'
+    valueFgColor: '#f8f8f2'
+    logoColor: '#f1fa8c'
+  proc_table:
+    fgColor: '#bd93f9'
+    fgWarning: '#f1fa8c'
+    fgPending: '#3b4048'
+    fgCompleted: '#50fa7b'
+    fgError: '#ff5555'
+    headerFgColor: '#f8f8f2'
+  help:
+    fgColor: '#8be9fd'
+    keyColor: '#f8f8f2'
+    hlColor: '#50fa7b'
+    categoryFgColor: '#8be9fd'
+  dialog:
+    fgColor: '#8be9fd'
+    bgColor: '#20222b'
+    contrastBgColor: '#282a36'
+    attentionBgColor: '#ff5555'
+    buttonFgColor: '#20222b'
+    buttonBgColor: '#353747'
+    buttonFocusFgColor: '#20222b'
+    buttonFocusBgColor: '#bd93f9'
+    labelFgColor: '#f1fa8c'
+    fieldFgColor: '#20222b'
+    fieldBgColor: '#6272a4'

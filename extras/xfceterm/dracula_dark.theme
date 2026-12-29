@@ -1,0 +1,9 @@
+[Scheme]
+Name="dracula_dark"
+ColorBackground=#282a36
+ColorForeground=#f8f8f2
+
+ColorSelectionBackground=#44475a
+ColorSelection=#f8f8f2
+
+ColorPalette=#20222b;#ff5555;#50fa7b;#f1fa8c;#bd93f9;#ff79c6;#8be9fd;#abb2bf;#44475a;#ff5555;#50fa7b;#f1fa8c;#bd93f9;#ff79c6;#8be9fd;#f8f8f2

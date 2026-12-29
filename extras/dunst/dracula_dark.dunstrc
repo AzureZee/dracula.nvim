@@ -1,0 +1,17 @@
+# Dracula colors for dunst
+# For more configuration options see https://github.com/dunst-project/dunst/blob/master/dunstrc
+
+[urgency_low]
+    background = "#21222c"
+    foreground = "#f8f8f2"
+    frame_color = "#f8f8f2"
+
+[urgency_normal]
+    background = "#282a36"
+    foreground = "#f8f8f2"
+    frame_color = "#f8f8f2"
+
+[urgency_critical]
+    background = "#353747"
+    foreground = "#ff5555"
+    frame_color = "#ff5555"

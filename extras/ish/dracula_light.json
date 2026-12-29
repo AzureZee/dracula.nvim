@@ -1,0 +1,28 @@
+{
+  "name": "Dracula Light",
+  "version": 1,
+  "shared": {
+    "backgroundColor": "#fffbeb",
+    "colorPaletteOverrides": [
+      "#ccc9bc",
+      "#cb3a2a",
+      "#14710a",
+      "#846e15",
+      "#644ac9",
+      "#a3144d",
+      "#036a96",
+      "#4a4a4a",
+      "#d4ceb8",
+      "#ed2f00",
+      "#107f00",
+      "#947a00",
+      "#714eef",
+      "#be0057",
+      "#0077a8",
+      "#1f1f1f",
+    ],
+    "cursorColor": "#1f1f1f",
+    "foregroundColor": "#1f1f1f"
+  }
+}
+

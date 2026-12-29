@@ -1,0 +1,28 @@
+{
+  "name": "Dracula Dark",
+  "version": 1,
+  "shared": {
+    "backgroundColor": "#282a36",
+    "colorPaletteOverrides": [
+      "#20222b",
+      "#ff5555",
+      "#50fa7b",
+      "#f1fa8c",
+      "#bd93f9",
+      "#ff79c6",
+      "#8be9fd",
+      "#abb2bf",
+      "#44475a",
+      "#ff7171",
+      "#a1ffb2",
+      "#ffffff",
+      "#c8a3ff",
+      "#ff92ce",
+      "#bef2ff",
+      "#f8f8f2",
+    ],
+    "cursorColor": "#f8f8f2",
+    "foregroundColor": "#f8f8f2"
+  }
+}
+

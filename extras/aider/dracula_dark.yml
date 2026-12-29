@@ -1,0 +1,16 @@
+assistant-output-color: "#f8f8f2"
+
+# see the aider extra README for more information about setting the `code-theme`
+# https://github.com/folke/dracula.nvim/blob/extras/aider/README.md
+# code-theme: dracula-dark
+
+completion-menu-color: "#f8f8f2"
+completion-menu-bg-color: "#21222c"
+completion-menu-current-color: "#f8f8f2"
+completion-menu-current-bg-color: "#353747"
+
+tool-error-color: "#ff5555"
+tool-output-color: "#bd93f9"
+tool-warning-color: "#f1fa8c"
+
+user-input-color: "#50fa7b"
